@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concrete-block-wall-takeoff-cli"
+version = "1.0.0"
+description = "Multi-wall CMU takeoff with rectangular openings, custom block faces, bond beams, mortar bags and core-fill grout."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ConcreteSketch contributors"}]
+keywords = ["python", "cli", "concrete", "cmu", "masonry", "mortar", "grout"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent"]
+
+[project.urls]
+Homepage = "https://concretesketch.com/"
+Repository = "https://github.com/anleeylee/concrete-block-wall-takeoff-cli"
+Dataset = "https://www.kaggle.com/datasets/leeanleey/concrete-block-wall-reference"
+
+[project.scripts]
+concrete-block-wall-takeoff-cli = "concrete_block_wall_takeoff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

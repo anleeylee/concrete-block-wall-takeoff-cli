@@ -1,0 +1,38 @@
+{
+  "name": "concrete-block-wall-reference",
+  "title": "Concrete Block Wall Takeoff Reference",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC BY 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "homepage": "https://concretesketch.com/",
+  "sources": [
+    {
+      "title": "CEMEX USA block calculator",
+      "path": "https://www.cemexusa.com/blocks-calculator"
+    }
+  ],
+  "resources": [
+    {
+      "name": "block_wall_takeoff_reference",
+      "path": "block_wall_takeoff_reference.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "block_parameter_registry",
+      "path": "block_parameter_registry.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "data_dictionary",
+      "path": "data_dictionary.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+parameter,value,unit,provenance,source_url,verification_status,scope,verified_on
+blocks_per_sqft,1.125,blocks/ft²,INDUSTRY_REFERENCE,https://www.cemexusa.com/blocks-calculator,SOURCE_LISTED,Nominal 8x16 in face with 3/8 in joints,2026-12-19
+wall_waste_pct,5.0,percent,SITE_DEFAULT,https://concretesketch.com/concrete-block-calculator,SOURCE_LISTED,Straight-wall estimating default; editable,2026-12-19
+grout_yd3_per_filled_block,0.0085,yd³/block,SITE_REFERENCE,https://concretesketch.com/concrete-block-calculator,SOURCE_LISTED,8 in CMU only; not re-derived for other widths,2026-12-19
+blocks_per_80lb_mortar_bag,12.5,blocks/bag,SITE_REFERENCE,https://concretesketch.com/concrete-block-calculator,SOURCE_LISTED,3/8 in joints; actual coverage varies,2026-12-19
+blocks_per_60lb_mortar_bag,9.5,blocks/bag,SITE_REFERENCE,https://concretesketch.com/concrete-block-calculator,SOURCE_LISTED,3/8 in joints; actual coverage varies,2026-12-19

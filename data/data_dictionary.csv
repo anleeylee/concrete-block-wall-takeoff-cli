@@ -1,0 +1,42 @@
+file,field,type,description
+block_wall_takeoff_reference.csv,reference_id,string,Reference id.
+block_wall_takeoff_reference.csv,length_ft,integer,Length ft.
+block_wall_takeoff_reference.csv,height_ft,integer,Height ft.
+block_wall_takeoff_reference.csv,openings_ft,string,Openings ft.
+block_wall_takeoff_reference.csv,project_id,string,Project id.
+block_wall_takeoff_reference.csv,wall_id,string,Wall id.
+block_wall_takeoff_reference.csv,gross_area_sqft,number,Gross area sqft.
+block_wall_takeoff_reference.csv,opening_area_sqft,number,Opening area sqft.
+block_wall_takeoff_reference.csv,net_area_sqft,number,Net area sqft.
+block_wall_takeoff_reference.csv,face_length_in,number,Face length in.
+block_wall_takeoff_reference.csv,face_height_in,number,Face height in.
+block_wall_takeoff_reference.csv,base_blocks_exact,number,Base blocks exact.
+block_wall_takeoff_reference.csv,waste_pct,number,Waste pct.
+block_wall_takeoff_reference.csv,waste_adjusted_blocks_exact,number,Waste adjusted blocks exact.
+block_wall_takeoff_reference.csv,total_blocks,integer,Total blocks.
+block_wall_takeoff_reference.csv,bond_beam_courses,integer,Bond beam courses.
+block_wall_takeoff_reference.csv,bond_beam_blocks,integer,Bond beam blocks.
+block_wall_takeoff_reference.csv,filled_ratio,number,Filled ratio.
+block_wall_takeoff_reference.csv,filled_block_equivalents,number,Filled block equivalents.
+block_wall_takeoff_reference.csv,grout_yd3_per_filled_block,number,Grout yd3 per filled block.
+block_wall_takeoff_reference.csv,grout_yd3,number,Grout yd3.
+block_wall_takeoff_reference.csv,grout_80lb_bags_exact,number,Grout 80lb bags exact.
+block_wall_takeoff_reference.csv,mortar_80lb_bags_exact,number,Mortar 80lb bags exact.
+block_wall_takeoff_reference.csv,mortar_60lb_bags_exact,number,Mortar 60lb bags exact.
+block_wall_takeoff_reference.csv,grout_80lb_bags,integer,Grout 80lb bags.
+block_wall_takeoff_reference.csv,mortar_80lb_bags,integer,Mortar 80lb bags.
+block_wall_takeoff_reference.csv,mortar_60lb_bags,integer,Mortar 60lb bags.
+block_wall_takeoff_reference.csv,record_type,string,Record type.
+block_wall_takeoff_reference.csv,provenance,string,Provenance.
+block_wall_takeoff_reference.csv,verification_status,string,Verification status.
+block_wall_takeoff_reference.csv,scope,string,Scope.
+block_wall_takeoff_reference.csv,source_url,string,Source url.
+block_wall_takeoff_reference.csv,verified_on,string,Verified on.
+block_parameter_registry.csv,parameter,string,Parameter.
+block_parameter_registry.csv,value,number,Value.
+block_parameter_registry.csv,unit,string,Unit.
+block_parameter_registry.csv,provenance,string,Provenance.
+block_parameter_registry.csv,source_url,string,Source url.
+block_parameter_registry.csv,verification_status,string,Verification status.
+block_parameter_registry.csv,scope,string,Scope.
+block_parameter_registry.csv,verified_on,string,Verified on.

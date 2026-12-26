@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+<rect width="1200" height="480" fill="#f4f1ea"/><style>text{font-family:Arial,sans-serif;fill:#263238}.box{fill:#fff;stroke:#b66a3c;stroke-width:3}.arrow{stroke:#52636b;stroke-width:4;fill:none}</style>
+<text x="600" y="55" text-anchor="middle" font-size="32" font-weight="bold">Concrete Block Wall Takeoff CLI</text>
+<rect class="box" x="60" y="140" width="270" height="150" rx="18"/><rect class="box" x="465" y="140" width="270" height="150" rx="18"/><rect class="box" x="870" y="140" width="270" height="150" rx="18"/>
+<path class="arrow" d="M335 215h120m-20-15 20 15-20 15M740 215h120m-20-15 20 15-20 15"/>
+<text x="195" y="200" text-anchor="middle" font-size="25">CSV geometry ledger</text><text x="195" y="240" text-anchor="middle" font-size="20">validated user inputs</text>
+<text x="600" y="200" text-anchor="middle" font-size="25">Deterministic Python</text><text x="600" y="240" text-anchor="middle" font-size="20">standard library + tests</text>
+<text x="1005" y="200" text-anchor="middle" font-size="25">Takeoff + open data</text><text x="1005" y="240" text-anchor="middle" font-size="20">CSV / JSON / citation</text>
+<text x="600" y="385" text-anchor="middle" font-size="22">Offline material estimating — no structural design or live supplier quotes</text>
+</svg>

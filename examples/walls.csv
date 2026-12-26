@@ -1,0 +1,5 @@
+project_id,wall_id,length_ft,height_ft,face_length_in,face_height_in,waste_pct,filled_ratio,grout_yd3_per_block,mortar_blocks_per_80lb_bag,mortar_blocks_per_60lb_bag,bond_beam_courses,openings_ft
+B-301,north,40,8,16,8,5,1,0.0085,12.5,9.5,1,"3,7"
+B-301,return,18,8,16,8,5,0.33,0.0085,12.5,9.5,1,"3,4"
+B-302,garage,30,10,16,8,10,0.5,0.0085,12.5,9.5,2,"8,7;3,3"
+B-302,planter,12,4,16,8,5,0,0.0085,12.5,9.5,0,
